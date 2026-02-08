@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Data / models
+data/processed/*.csv
+models/*.pkl
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS/Editor
+.DS_Store
+.vscode/
